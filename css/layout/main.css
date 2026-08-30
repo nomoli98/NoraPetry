@@ -1,0 +1,103 @@
+main {
+  border-radius : 10px;
+
+  .intro {
+    display          : flex;
+    justify-content  : space-evenly;
+    gap              : 2rem;
+    margin-block     : 1rem;
+    padding-block    : 1rem;
+    padding-inline   : 1.6rem;
+
+    background-color : black;
+    border-radius    : 0 10px 10px 0;
+    border-left      : solid 3px var(--lime);
+
+    img {
+      width         : 200px;
+      aspect-ratio  : 1/1;
+      border-radius : 0 10px 10px 0;
+    }
+
+    ul {
+      display         : flex;
+      justify-content : space-evenly;
+      gap             : 2rem;
+      flex-wrap       : wrap;
+      list-style-type : none;
+      border-block    : 1px solid var(--lime);
+      padding-block   : 0.4rem;
+      padding-inline  : 0.8rem;
+    }
+
+    p {
+      margin-block : 1rem
+    }
+
+  }
+
+  .about-me {
+    padding-block    : 1rem;
+    padding-inline   : 1.6rem;
+    margin-block     : 1rem;
+
+    background-color : black;
+    border-radius    : 0 10px 10px 0;
+    border-left      : solid 3px var(--violet);
+
+    .section {
+      margin-block  : 1rem;
+      border-top    : solid 1px var(--violet);
+      padding-block : 0.4rem;
+
+      ul {
+        padding-left : 2rem;
+        list-style-position : inside;
+      }
+
+      ul.like {
+        list-style-image    : url('../../img/svgs/heart-svgrepo-com.svg');
+      }
+
+      ul.dislike {
+        list-style-image    : url('../../img/svgs/heart-crack-svgrepo-com.svg');
+      }
+
+      ul.hobbies{
+        list-style-image : url('../../img/svgs/circle-heart-svgrepo-com(1).svg');
+      }
+    }
+
+  }
+
+  .cv {
+    padding-block    : 1rem;
+    padding-inline   : 1.6rem;
+    margin-block     : 1rem;
+
+    background-color : black;
+    border-radius    : 0 10px 10px 0;
+    border-left      : solid 3px var(--lime);
+
+    .section {
+      margin-block  : 1rem;
+      border-top    : solid 1px var(--violet);
+      padding-block : 0.4rem;
+
+      ul {
+        list-style-type : none;
+
+        li {
+          border-top    : 1px var(--lime) dashed;
+          padding-left  : 2rem;
+          padding-block : 0.4rem;
+
+          h6 {
+            margin-bottom : 0.4rem;
+          }
+        }
+
+      }
+    }
+  }
+}

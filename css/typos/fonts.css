@@ -1,0 +1,52 @@
+:root {
+  --primary-font : 'Roboto';
+  --accent-font  : 'JetBrains Mono';
+}
+
+h1 {
+  font-family : var(--accent-font), monospace;
+  font-size   : xxx-large;
+  font-weight : 700;
+  text-transform : uppercase;
+}
+
+h2 {
+  font-family   : var(--accent-font), monospace;
+  font-size     : xx-large;
+  font-weight   : 700;
+  text-transform : uppercase;
+}
+
+h3 {
+  font-family : var(--accent-font), sans-serif;
+  font-size   : xx-large;
+  font-weight : 600;
+  text-transform : capitalize;
+
+}
+
+h4 {
+  font-family : var(--accent-font), sans-serif;
+  font-size   : x-large;
+  font-weight : 600;
+  text-transform : uppercase;
+
+}
+
+h5 {
+  font-family : var(--primary-font), sans-serif;
+  font-size   : large;
+  font-weight : 600;
+}
+
+h6 {
+  font-family : var(--primary-font), sans-serif;
+  font-size   : medium;
+  font-weight : 600;
+}
+
+p, a, span, ul, li, button, input, textarea, select {
+  font-family : var(--primary-font), sans-serif;
+  font-size   : medium;
+  font-weight : 400;
+}

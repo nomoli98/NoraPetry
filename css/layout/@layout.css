@@ -1,0 +1,17 @@
+@import './header.css';
+@import './main.css';
+@import './footer.css';
+
+body {
+  background-color : black;
+  color            : white;
+}
+
+header, main, footer {
+  background-color : var(--dark-grey);
+  color            : #ffffff;
+
+  padding-block    : 0.5rem;
+  padding-inline   : 2rem;
+  margin-block     : 1rem;
+}
